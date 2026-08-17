@@ -1,0 +1,8 @@
+.DS_Store
+.env
+.env.*
+*.log
+.idea/
+.vscode/
+node_modules/api/config.php
+.DS_Store
